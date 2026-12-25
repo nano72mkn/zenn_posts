@@ -1,5 +1,5 @@
 ---
-title: "AI秘書に「ついでにこれもお願い」を1年半続けた結果"
+title: "１年半でこうなった僕の秘書AI変遷"
 emoji: "🗒️"
 type: "idea"
 topics: ["ai", "claudecode", "obsidian", "discord", "mcp"]
